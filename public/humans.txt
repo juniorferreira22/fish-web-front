@@ -1,0 +1,3 @@
+Project: Massas para pesca em Guariba-SP (nome comercial a definir)
+Technology: Vite, TypeScript, Three.js
+Orders: WhatsApp
